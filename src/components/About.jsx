@@ -22,7 +22,7 @@ function AboutText() {
     <div ref={ref} className={`about-text reveal${inView ? ' visible' : ''}`}>
       <p>Hi, I'm <strong>Sundari</strong> — a Frontend Developer. I specialize in building modern, responsive web applications with a strong eye for detail and user experience.</p>
       <p>I'm passionate about the intersection of design and engineering — where pixel-perfect interfaces meet clean, maintainable code. I believe great software is built on empathy for the user.</p>
-      <p>When I'm not coding, I'm exploring design systems, contributing to open source, or mentoring junior developers in the community.</p>
+      <p>When I'm not coding, I'm exploring design systems and trying out new ideas in React.</p>
     </div>
   )
 }

@@ -17,7 +17,7 @@ export default function Hero() {
       <div className="hero-inner">
         <div className="hero-grid">
           <div>
-            <p style={{ ...s(100), fontFamily: "'DM Mono', monospace", fontSize: 11, letterSpacing: '0.22em', color: '#999', textTransform: 'uppercase', marginBottom: 24 }}>
+            <p style={{ ...s(100), fontFamily: "'DM Mono', monospace", fontSize: 12, letterSpacing: '0.22em', color: '#666', textTransform: 'uppercase', marginBottom: 24 }}>
               Frontend Developer
             </p>
             <h1 className="hero-title" style={s(220)}>
@@ -65,8 +65,8 @@ export default function Hero() {
           </div>
         </div>
 
-        <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 8, marginTop: 64, opacity: visible ? 0.45 : 0, transition: 'opacity 1s ease 1.5s' }}>
-          <span style={{ fontFamily: "'DM Mono', monospace", fontSize: 10, letterSpacing: '0.15em', color: '#aaa' }}>SCROLL</span>
+        <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 8, marginTop: 64, opacity: visible ? 1 : 0, transition: 'opacity 1s ease 1.5s' }}>
+          <span style={{ fontFamily: "'DM Mono', monospace", fontSize: 12, letterSpacing: '0.15em', color: '#666' }}>SCROLL</span>
           <div style={{ width: 1, height: 40, background: '#aaa', animation: 'scrollPulse 2s ease-in-out infinite' }} />
         </div>
       </div>

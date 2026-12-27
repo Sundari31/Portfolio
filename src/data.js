@@ -99,10 +99,10 @@ export const CERTIFICATES = [
 ]
 
 export const STATS = [
-  { value: '1+',  label: 'Year Learning' },
+  { value: '1.5+',  label: 'Year Learning' },
   { value: '10+', label: 'Projects Built' },
   { value: '4+', label: 'Certificates' },
-  { value: '∞',   label: 'Cups of Coffee' },
+  { value: '5',  label: 'Live Projects' },
 ]
 
 export const SOCIALS = [

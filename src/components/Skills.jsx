@@ -3,7 +3,7 @@ import { useInView } from '../hooks/useInView'
 import SectionTitle from './SectionTitle'
 import { SKILLS } from '../data'
 
-const CATS = ['All', 'Core', 'Framework', 'Styling', 'Design', 'Tools']
+const CATS = ['All', 'Core', 'Framework', 'Styling', 'Tools']
 
 export default function Skills() {
   const [active, setActive] = useState('All')
