@@ -66,6 +66,14 @@ export const PROJECTS = [
 export const CERTIFICATES = [
   {
     id: 1,
+    title: 'Frontend Web Development',
+    issuer: 'Skill India',
+    date: 'August 2026',
+    badge: 'FD',
+    badgeColor: 'bg-blue-600 text-white',
+  },
+  {
+    id: 2,
     title: 'Frontend Development',
     issuer: 'Simplilearn',
     date: 'August 2025',
@@ -73,7 +81,7 @@ export const CERTIFICATES = [
     badgeColor: 'bg-blue-600 text-white',
   },
   {
-    id: 2,
+    id: 3,
     title: 'User Interface',
     issuer: 'Simplilearn',
     date: 'August 2025',
@@ -81,7 +89,7 @@ export const CERTIFICATES = [
     badgeColor: 'bg-yellow-400 text-yellow-900',
   },
   {
-    id: 3,
+    id: 4,
     title: 'Excel',
     issuer: 'Coursera',
     date: 'July 2024',
@@ -89,7 +97,7 @@ export const CERTIFICATES = [
     badgeColor: 'bg-neutral-900 text-white',
   },
   {
-    id: 4,
+    id: 5,
     title: 'WordPress',
     issuer: 'Coursera',
     date: 'July 2025',
